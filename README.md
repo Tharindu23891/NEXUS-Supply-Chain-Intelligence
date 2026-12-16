@@ -111,6 +111,31 @@ Developed four interactive dashboard pages:
 - Geographical comparisons.
 - Regional delivery insights.
 
+
+## 📊 Power BI Dashboard
+
+The NEXUS Supply Chain Intelligence Platform includes four interactive Power BI dashboard pages designed to monitor supply chain performance and provide actionable business insights.
+
+### 1. Executive Overview
+
+![Executive Overview](assets/dashboard/executive_overview.png)
+
+### 2. Delivery Intelligence
+
+![Delivery Intelligence](assets/dashboard/delivery_intelligence.png)
+
+### 3. Sales & Profitability
+
+![Sales and Profitability](assets/dashboard/sales_profitability.png)
+
+### 4. Geographic & Market Intelligence
+
+![Geographic and Market Intelligence](assets/dashboard/geographic_market.png)
+
+
+
+
+
 ### 4. Machine Learning – Late Delivery Prediction
 
 Developed an order-level binary classification model to identify orders associated with late delivery risk.

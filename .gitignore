@@ -1,0 +1,42 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Raw and processed datasets
+data/raw/*
+data/processed/*
+data/external/*
+
+# Sensitive access logs
+tokenized_access_logs.csv
+
+# Temporary files and logs
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Power BI files (use screenshots in the repository instead)
+*.pbix
+
+# Editor settings
+.vscode/
+.idea/
+
+# Avoid duplicate notebook reports
+notebooks/reports/

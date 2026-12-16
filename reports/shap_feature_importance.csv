@@ -1,0 +1,211 @@
+Feature,Mean_SHAP_Importance
+num__scheduled_shipping_days,1.5645965
+num__order_hour,0.21637402
+num__average_product_price,0.040305395
+num__total_sales,0.03941773
+num__total_revenue,0.03472968
+num__total_discount,0.03035786
+num__order_month,0.03000127
+num__order_day,0.024837913
+num__total_quantity,0.017644528
+num__order_day_of_week,0.015663024
+cat__order_country_Nigeria,0.012090524
+num__distinct_departments,0.008617235
+cat__order_country_República Democrática del Congo,0.008486553
+num__distinct_products,0.007283417
+num__distinct_categories,0.0068572084
+cat__order_country_Rusia,0.006527299
+cat__customer_segment_Corporate,0.006262459
+cat__order_region_Canada,0.005965359
+cat__order_country_Mozambique,0.0057661007
+num__order_year,0.0049786707
+cat__order_region_Eastern Europe,0.0048378636
+cat__order_region_West Africa,0.004692799
+num__total_items,0.0041888193
+cat__order_country_Panamá,0.004026627
+cat__market_Africa,0.003971067
+cat__market_Europe,0.0035156733
+cat__order_country_Hungría,0.0032803842
+cat__order_country_Togo,0.003097138
+cat__order_region_Western Europe,0.0029618859
+cat__order_country_Marruecos,0.002865024
+cat__customer_segment_Consumer,0.002783456
+cat__order_country_Reino Unido,0.0026695246
+cat__market_LATAM,0.0025844104
+cat__order_region_West Asia,0.0025787686
+cat__order_country_Polonia,0.0023573262
+cat__order_country_Italia,0.0022591376
+cat__order_country_Rumania,0.002228854
+cat__order_country_Costa de Marfil,0.0021512217
+cat__order_country_Benín,0.0021301256
+cat__order_region_East Africa,0.0019884924
+cat__order_region_Central Africa,0.0019765461
+cat__order_country_Israel,0.0019009925
+cat__market_Pacific Asia,0.0018621794
+cat__customer_segment_Home Office,0.0017979161
+cat__order_country_Cuba,0.0017426816
+cat__order_country_Alemania,0.0017064306
+cat__order_region_Southern Europe,0.001674294
+cat__order_region_North Africa,0.0016710564
+cat__order_country_Zambia,0.0016669305
+cat__order_country_Yemen,0.0016590981
+cat__order_country_Colombia,0.0016293694
+cat__order_region_South of  USA ,0.0015423954
+cat__order_country_Croacia,0.0015401851
+cat__order_country_Irak,0.0015003643
+cat__order_country_Irán,0.0014795029
+cat__order_country_Jordania,0.0014657992
+cat__order_country_Kenia,0.0014207578
+cat__order_country_Turquía,0.0014016101
+cat__order_region_Central America,0.0013747149
+cat__order_country_Azerbaiyán,0.0013343402
+cat__order_region_South Asia,0.001326538
+cat__order_country_Ucrania,0.0013068723
+cat__market_USCA,0.0011957698
+cat__order_region_West of USA ,0.0011667722
+cat__order_country_Ruanda,0.0011357978
+cat__order_country_Egipto,0.00113326
+cat__order_region_US Center ,0.001110339
+cat__order_country_Lituania,0.001100451
+cat__order_country_Australia,0.0010989957
+cat__order_country_Ghana,0.0010542916
+cat__order_country_Honduras,0.0010103554
+cat__order_country_Canada,0.0009430489
+cat__order_region_South America,0.00093672785
+cat__order_country_Camerún,0.00092562824
+cat__order_country_Arabia Saudí,0.0008879363
+cat__order_country_Suecia,0.0008737448
+cat__order_country_Indonesia,0.00086262217
+cat__order_country_Madagascar,0.0008422677
+cat__order_region_Northern Europe,0.0008233871
+cat__order_country_Turkmenistán,0.000784346
+cat__order_country_Mali,0.00076718174
+cat__order_country_República Dominicana,0.00076560426
+cat__order_region_East of USA,0.0007642961
+cat__order_country_México,0.00071413734
+cat__order_region_Southeast Asia,0.0006915003
+cat__order_region_Oceania,0.00065574376
+cat__order_country_Brasil,0.00064530317
+cat__order_country_India,0.00061521586
+cat__order_country_Níger,0.00060428353
+cat__order_country_República Checa,0.0005961771
+cat__order_country_Kirguistán,0.00057745003
+cat__order_country_Venezuela,0.000574107
+cat__order_country_Senegal,0.00056582637
+cat__order_country_Sudán,0.0005640855
+cat__order_country_Albania,0.00054558413
+cat__order_country_Malasia,0.00053784554
+cat__order_country_Nueva Zelanda,0.00049637177
+cat__order_country_SudAfrica,0.0004820117
+cat__order_country_Chile,0.0004766438
+cat__order_country_Austria,0.0004541972
+cat__order_country_Finlandia,0.0004514834
+cat__order_country_Francia,0.00045117526
+cat__order_region_Caribbean,0.00044939114
+cat__order_country_Bangladés,0.00042688326
+cat__order_country_Nicaragua,0.00042137603
+cat__order_country_Zimbabue,0.00041389005
+cat__order_country_China,0.00039482664
+cat__order_country_Bulgaria,0.00036757425
+cat__order_country_Tanzania,0.00036492417
+cat__order_country_El Salvador,0.00035471236
+cat__order_region_Eastern Asia,0.00034165563
+cat__order_country_Estados Unidos,0.00033835825
+cat__order_region_Central Asia,0.0003207394
+cat__order_country_Irlanda,0.00031812023
+cat__order_country_Países Bajos,0.00029563415
+cat__order_country_Guatemala,0.00028325192
+cat__order_country_Georgia,0.00026545222
+cat__order_region_Southern Africa,0.0002600674
+cat__order_country_Uzbekistán,0.00025762743
+cat__order_country_Singapur,0.00025627736
+cat__order_country_Tailandia,0.00025425927
+cat__order_country_Angola,0.00024810003
+cat__order_country_Argentina,0.00021661734
+cat__order_country_Jamaica,0.00018992875
+cat__order_country_Myanmar (Birmania),0.0001853619
+cat__order_country_Pakistán,0.00016112207
+cat__order_country_Corea del Sur,0.00015255838
+cat__order_country_Perú,0.00014734188
+cat__order_country_Filipinas,0.00014589947
+cat__order_country_Kazajistán,0.00013262291
+cat__order_country_Taiwán,0.00013200007
+cat__order_country_Dinamarca,0.00012583051
+cat__order_country_Mongolia,0.00012277912
+cat__order_country_Yibuti,0.000106292544
+cat__order_country_Japón,0.00010542755
+cat__order_country_Vietnam,0.00010289809
+cat__order_country_Haití,9.863623e-05
+cat__order_country_Afganistán,9.635049e-05
+cat__order_country_España,9.463333e-05
+cat__order_country_Siria,9.2853974e-05
+cat__order_country_Noruega,9.0561e-05
+cat__order_country_Ecuador,7.124049e-05
+cat__order_country_Portugal,6.752672e-05
+cat__order_country_Libia,5.5497396e-05
+cat__order_country_Bélgica,5.5106048e-05
+cat__order_country_Suiza,5.3764066e-05
+cat__order_country_Trinidad y Tobago,3.4352102e-05
+cat__order_country_Uruguay,3.2755797e-05
+cat__order_country_Bolivia,2.9800687e-05
+cat__order_country_Camboya,2.8464985e-05
+cat__order_country_Nepal,2.2324848e-05
+cat__order_country_Martinica,1.9704641e-05
+cat__order_country_Bután,0.0
+cat__order_country_Bielorrusia,0.0
+cat__order_country_Belice,0.0
+cat__order_country_Baréin,0.0
+cat__order_country_Barbados,0.0
+cat__order_country_Armenia,0.0
+cat__order_country_Bosnia y Herzegovina,0.0
+cat__order_country_Argelia,0.0
+cat__order_country_Botsuana,0.0
+cat__order_country_Burkina Faso,0.0
+cat__order_country_Costa Rica,0.0
+cat__order_country_Chipre,0.0
+cat__order_country_Burundi,0.0
+cat__order_country_Chad,0.0
+cat__order_country_Guinea Ecuatorial,0.0
+cat__order_country_Eritrea,0.0
+cat__order_country_Eslovaquia,0.0
+cat__order_country_Eslovenia,0.0
+cat__order_country_Guinea,0.0
+cat__order_country_Gabón,0.0
+cat__order_country_Estonia,0.0
+cat__order_country_Etiopía,0.0
+cat__order_country_Emiratos Árabes Unidos,0.0
+cat__order_country_Guyana,0.0
+cat__order_country_Guinea-Bissau,0.0
+cat__order_country_Hong Kong,0.0
+cat__order_country_Montenegro,0.0
+cat__order_country_Moldavia,0.0
+cat__order_country_Mauritania,0.0
+cat__order_country_Líbano,0.0
+cat__order_country_Luxemburgo,0.0
+cat__order_country_Macedonia,0.0
+cat__order_country_Lesoto,0.0
+cat__order_country_Liberia,0.0
+cat__order_country_Kuwait,0.0
+cat__order_country_Laos,0.0
+cat__order_country_Guayana Francesa,0.0
+cat__order_country_Guadalupe,0.0
+cat__order_country_Grecia,0.0
+cat__order_country_Namibia,0.0
+cat__order_country_Omán,0.0
+cat__order_country_Papúa Nueva Guinea,0.0
+cat__order_country_Serbia,0.0
+cat__order_country_Sierra Leona,0.0
+cat__order_country_República de Gambia,0.0
+cat__order_country_República del Congo,0.0
+cat__order_country_República Centroafricana,0.0
+cat__order_country_Qatar,0.0
+cat__order_country_Paraguay,0.0
+cat__order_country_Somalia,0.0
+cat__order_country_Tayikistán,0.0
+cat__order_country_Surinam,0.0
+cat__order_country_Sáhara Occidental,0.0
+cat__order_country_Sudán del Sur,0.0
+cat__order_country_Suazilandia,0.0
+cat__order_country_Sri Lanka,0.0
+cat__order_country_Uganda,0.0
+cat__order_country_Túnez,0.0

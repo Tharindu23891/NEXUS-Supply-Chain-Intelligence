@@ -283,4 +283,58 @@ GitHub: [Tharindu23891](https://github.com/Tharindu23891)
 
 ---
 
-*This project was developed as a practical portfolio project to demonstrate skills in data engineering, business intelligence, data analytics, and machine learning.*
+
+---
+##  Streamlit Application
+
+NEXUS includes an interactive Streamlit web application that allows users to explore supply chain insights and generate late delivery predictions using the trained XGBoost machine learning model.
+
+### Application Features
+
+- **Single Order Prediction:** Enter order details and predict the likelihood of late delivery.
+- **Batch Prediction:** Upload a CSV file to generate predictions for multiple orders.
+- **Model Performance:** Explore model evaluation metrics, including accuracy, precision, recall, F1-score and ROC-AUC.
+- **Confusion Matrix:** Understand the model's classification performance.
+- **Model Explainability:** Explore SHAP-based feature importance and understand the factors influencing late delivery predictions.
+
+### Running the Application
+
+Clone the repository and install the dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Configure your PostgreSQL credentials in the local `.env` file if you intend to use the database functionality.
+
+Run the Streamlit application:
+
+```bash
+streamlit run app/streamlit_app.py
+```
+
+The application will open in your browser at the local Streamlit address.
+
+
+
+---
+
+## 🚀 Streamlit Application
+
+The NEXUS platform includes an interactive Streamlit web application that enables users to generate late delivery predictions, perform batch predictions, and explore machine learning model insights.
+
+### 1. Prediction Interface
+
+![Prediction Interface](assets/streamlit/prediction_interface.png)
+
+### 2. Batch Prediction
+
+![Batch Prediction](assets/streamlit/batch_prediction.png)
+
+### 3. Model Performance
+
+![Model Performance](assets/streamlit/model_performance.png)
+
+### 4. Model Explainability
+
+![Model Explainability](assets/streamlit/model_explainability.png)
